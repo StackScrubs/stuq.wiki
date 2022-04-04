@@ -1,1 +1,1 @@
-Welcome to the stuq wiki!
+# Welcome to the stuq wiki!
